@@ -76,14 +76,11 @@ Notebook menghasilkan `tabel_evaluasi.csv`, `tabel_galat_fase.csv`, `prediksi_uj
 
 ```
 .
-├── Notebook_Peramalan_Panen_SARIMA_RandomForest.ipynb   # seluruh analisis, langkah 0 sampai 6
-├── Rancangan_Keberlanjutan_Rantai_Pasok_Pasar_Tani.xlsx # data (lihat catatan di bawah)
-├── requirements.txt
-├── poster.pdf                                           # poster A1 (opsional)
+├── 24083010063_Carissa_Naura_Rajwa_Final.ipnyb
+├── Rancangan_Keberlanjutan_Rantai_Pasok_Pasar_Tani.xlsx
+├── 24083010063_Carissa Naura Rajwa_Poster ADW.png
 └── README.md
 ```
-
-> Catatan: pastikan data boleh dibagikan sebelum diunggah. Jika tidak, hapus berkas Excel dan jelaskan cara memperolehnya.
 
 ## Referensi
 
